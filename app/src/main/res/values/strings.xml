@@ -1,3 +1,44 @@
 <resources>
     <string name="app_name">Reservations</string>
+    <string-array name="vrsta_posega_array">
+        <item>Diagnostika</item>
+        <item>Popravilo</item>
+        <item>Nadgradnja</item>
+        <item>Drugo</item>
+    </string-array>
+    <string name="contact_details_title">Kontaktni podatki</string>
+    <string name="contact_details_subtitle">Vnesite podatke za rezervacijo termina.</string>
+    <string name="label_name">IME IN PRIIMEK</string>
+    <string name="hint_name">Ana Novak</string>
+    <string name="label_email">E-POŠTNI NASLOV</string>
+    <string name="hint_email">ana.novak@example.si</string>
+    <string name="label_phone">TELEFON</string>
+    <string name="hint_phone">031 555 123</string>
+    <string name="label_poseg">VRSTA POSEGA</string>
+    <string name="label_description">OPIS TEŽAVE</string>
+    <string name="hint_description">Opišite težavo z vašo napravo...</string>
+    <string name="visit_term_title">Termin obiska</string>
+    <string name="visit_term_subtitle">Izberite datum in uro.</string>
+    <string name="label_date">DATUM</string>
+    <string name="hint_date">Izberite datum</string>
+    <string name="label_time">URA</string>
+    <string name="hint_time">Izberite uro</string>
+    <string name="label_contact_method">NAČIN KONTAKTA</string>
+    <string name="rb_email">E-pošta</string>
+    <string name="rb_phone">Telefonski klic</string>
+    <string name="rb_sms">SMS</string>
+    <string name="note_title">Opomba</string>
+    <string name="note_text">Rezervacija je demonstracijska;\npodatki se ne pošiljajo servisu.</string>
+    <string name="btn_confirm">POTRDI REZERVACIJO</string>
+    <string name="back_desc">Nazaj</string>
+    <string name="dialog_title">Potrditev zahtevka</string>
+    <string name="dialog_confirm">POTRDI</string>
+    <string name="dialog_cancel">PREKLIČI</string>
+    <string name="toast_success">Rezervacija uspešno oddana (demonstracija).</string>
+    <string name="toast_select_date">Prosimo, izberite datum obiska.</string>
+    <string name="toast_select_time">Prosimo, izberite uro obiska.</string>
+    <string name="toast_select_contact">Prosimo, izberite način kontakta.</string>
+    <string name="error_name">Vnesite ime in priimek</string>
+    <string name="error_email">Vnesite e-poštni naslov</string>
+    <string name="error_phone">Vnesite telefonsko številko</string>
 </resources>
